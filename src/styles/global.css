@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Custom global styles */
+
+@theme {
+  --color-primary: #2f3d4c;
+  --color-secondary: #495f76;
+  --color-accent: #d4af37;
+  --color-bg: #f9fafb;
+  --color-surface: #dfe5e3;
+  --color-text: #111827;
+
+  --color-accent-secondary: #a82300;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
